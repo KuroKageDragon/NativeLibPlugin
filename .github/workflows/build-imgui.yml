@@ -21,7 +21,7 @@ jobs:
       - name: Clone imgui-java v1.92.7.1
         run: |
           rm -rf imgui-java
-          git clone --depth 1 --branch v1.92.7.1 --recurse-submodules https://github.com
+          git clone --depth 1 --branch v1.92.7.1 --recurse-submodules https://github.com/SpaiR/imgui-java.git
 
 
       - name: Build imgui-java C++ sources for Android arm64
